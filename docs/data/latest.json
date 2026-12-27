@@ -1,11 +1,11 @@
 {
   "meta": {
     "site_name": "德州供应商重污染减产监督台",
-    "generated_at": "2026-12-27T19:56:36+08:00",
+    "generated_at": "2026-12-28T01:27:43+08:00",
     "analysis_date": "2026-12-25",
     "analysis_generated_at": "2026-12-25T11:18:11+08:00",
     "status": "unchanged",
-    "status_label": "公告未更新，已按最新气象刷新预计解除时间",
+    "status_label": "公告未更新，沿用上次分析",
     "source_url": "https://dzbee.dezhou.gov.cn/n23586430/index.html",
     "timezone": "Asia/Shanghai",
     "supplier_count": 1,
@@ -20,7 +20,7 @@
       "predicted_days": 4,
       "predicted_end": null,
       "elapsed_days": 2,
-      "as_of": "2026-12-27T19:56+08:00",
+      "as_of": "2026-12-28T01:27+08:00",
       "conditional": false,
       "conditional_samples": 0,
       "remaining_days": null,
@@ -146,8 +146,8 @@
       "error": "SMTPAuthenticationError: (535, b'Error: authentication failed')",
       "subject": "[Supplier Watch] Orange alert lifted — response terminated in Dezhou"
     },
-    "prediction_refreshed_at": "2026-12-27T19:56:36+08:00",
-    "analysis_refreshed_at": "2026-12-27T19:56:36+08:00"
+    "prediction_refreshed_at": "2026-12-28T01:27:43+08:00",
+    "analysis_refreshed_at": "2026-12-28T01:27:43+08:00"
   },
   "notice": {
     "id": "c102952848",
@@ -181,25 +181,25 @@
   },
   "air": {
     "current": {
-      "aqi": 87.0,
-      "level": "良",
+      "aqi": 107.0,
+      "level": "轻度污染",
       "station": "Dezhou (德州)",
-      "pm25": 64.6,
-      "pm10": 66.0,
-      "o3": 39.0,
-      "no2": 10.6,
-      "so2": 9.2,
+      "pm25": 80.6,
+      "pm10": 86.0,
+      "o3": 24.4,
+      "no2": 14.3,
+      "so2": 11.7,
       "co": 0.0,
       "dominant": "PM2.5",
-      "time": "2026-12-27 19:00:00",
+      "time": "2026-12-28 01:00:00",
       "url": "https://aqicn.org/city/dezhou"
     },
     "weather": {
-      "time": "2026-12-27T19:45",
-      "temperature": -0.4,
-      "humidity": 19.0,
-      "wind_speed": 11.9,
-      "wind_dir": 205.0,
+      "time": "2026-12-28T01:15",
+      "temperature": -3.0,
+      "humidity": 45.0,
+      "wind_speed": 7.8,
+      "wind_dir": 236.0,
       "precipitation": 0.0,
       "weather_code": 0
     },
@@ -207,344 +207,8 @@
       "level": "好",
       "note": "风速 >4m/s，扩散条件转好，应急响应可能提前解除"
     },
-    "forecast_pm25_avg_next24h": 76,
+    "forecast_pm25_avg_next24h": 105,
     "hourly": [
-      {
-        "t": "2026-12-26T00:00",
-        "pm25": 44.4,
-        "pm10": 48.3,
-        "o3": 11.0,
-        "no2": 48.8,
-        "so2": 13.3,
-        "co": 473.0,
-        "dust": 1.0,
-        "aqi": 115,
-        "wind": null,
-        "rain": null,
-        "humidity": null
-      },
-      {
-        "t": "2026-12-26T01:00",
-        "pm25": 46.8,
-        "pm10": 51.5,
-        "o3": 10.0,
-        "no2": 49.6,
-        "so2": 12.9,
-        "co": 486.0,
-        "dust": 1.0,
-        "aqi": 106,
-        "wind": null,
-        "rain": null,
-        "humidity": null
-      },
-      {
-        "t": "2026-12-26T02:00",
-        "pm25": 51.2,
-        "pm10": 56.5,
-        "o3": 8.0,
-        "no2": 50.6,
-        "so2": 13.1,
-        "co": 514.0,
-        "dust": 1.0,
-        "aqi": 99,
-        "wind": null,
-        "rain": null,
-        "humidity": null
-      },
-      {
-        "t": "2026-12-26T03:00",
-        "pm25": 59.0,
-        "pm10": 64.5,
-        "o3": 5.0,
-        "no2": 52.9,
-        "so2": 14.3,
-        "co": 568.0,
-        "dust": 1.0,
-        "aqi": 95,
-        "wind": null,
-        "rain": null,
-        "humidity": null
-      },
-      {
-        "t": "2026-12-26T04:00",
-        "pm25": 65.9,
-        "pm10": 71.5,
-        "o3": 3.0,
-        "no2": 55.3,
-        "so2": 16.0,
-        "co": 637.0,
-        "dust": 1.0,
-        "aqi": 94,
-        "wind": null,
-        "rain": null,
-        "humidity": null
-      },
-      {
-        "t": "2026-12-26T05:00",
-        "pm25": 65.9,
-        "pm10": 71.0,
-        "o3": 1.0,
-        "no2": 56.7,
-        "so2": 17.7,
-        "co": 702.0,
-        "dust": 1.0,
-        "aqi": 95,
-        "wind": null,
-        "rain": null,
-        "humidity": null
-      },
-      {
-        "t": "2026-12-26T06:00",
-        "pm25": 63.8,
-        "pm10": 68.7,
-        "o3": 0.0,
-        "no2": 56.7,
-        "so2": 19.2,
-        "co": 772.0,
-        "dust": 1.0,
-        "aqi": 99,
-        "wind": null,
-        "rain": null,
-        "humidity": null
-      },
-      {
-        "t": "2026-12-26T07:00",
-        "pm25": 67.1,
-        "pm10": 71.7,
-        "o3": 0.0,
-        "no2": 55.5,
-        "so2": 20.7,
-        "co": 837.0,
-        "dust": 1.0,
-        "aqi": 103,
-        "wind": null,
-        "rain": null,
-        "humidity": null
-      },
-      {
-        "t": "2026-12-26T08:00",
-        "pm25": 74.5,
-        "pm10": 78.7,
-        "o3": 3.0,
-        "no2": 31.0,
-        "so2": 22.2,
-        "co": 850.0,
-        "dust": 0.0,
-        "aqi": 108,
-        "wind": null,
-        "rain": null,
-        "humidity": null
-      },
-      {
-        "t": "2026-12-26T09:00",
-        "pm25": 72.4,
-        "pm10": 75.9,
-        "o3": 12.0,
-        "no2": 29.8,
-        "so2": 22.3,
-        "co": 772.0,
-        "dust": 1.0,
-        "aqi": 113,
-        "wind": null,
-        "rain": null,
-        "humidity": null
-      },
-      {
-        "t": "2026-12-26T10:00",
-        "pm25": 60.8,
-        "pm10": 65.0,
-        "o3": 25.0,
-        "no2": 28.0,
-        "so2": 22.3,
-        "co": 642.0,
-        "dust": 2.0,
-        "aqi": 116,
-        "wind": null,
-        "rain": null,
-        "humidity": null
-      },
-      {
-        "t": "2026-12-26T11:00",
-        "pm25": 41.4,
-        "pm10": 47.0,
-        "o3": 37.0,
-        "no2": 25.6,
-        "so2": 21.2,
-        "co": 527.0,
-        "dust": 4.0,
-        "aqi": 118,
-        "wind": null,
-        "rain": null,
-        "humidity": null
-      },
-      {
-        "t": "2026-12-26T12:00",
-        "pm25": 25.3,
-        "pm10": 34.9,
-        "o3": 49.0,
-        "no2": 21.4,
-        "so2": 17.9,
-        "co": 437.0,
-        "dust": 7.0,
-        "aqi": 118,
-        "wind": null,
-        "rain": null,
-        "humidity": null
-      },
-      {
-        "t": "2026-12-26T13:00",
-        "pm25": 21.1,
-        "pm10": 30.6,
-        "o3": 61.0,
-        "no2": 16.5,
-        "so2": 13.6,
-        "co": 362.0,
-        "dust": 10.0,
-        "aqi": 118,
-        "wind": null,
-        "rain": null,
-        "humidity": null
-      },
-      {
-        "t": "2026-12-26T14:00",
-        "pm25": 18.6,
-        "pm10": 27.1,
-        "o3": 66.0,
-        "no2": 14.9,
-        "so2": 10.5,
-        "co": 335.0,
-        "dust": 12.0,
-        "aqi": 118,
-        "wind": null,
-        "rain": null,
-        "humidity": null
-      },
-      {
-        "t": "2026-12-26T15:00",
-        "pm25": 16.8,
-        "pm10": 24.0,
-        "o3": 62.0,
-        "no2": 18.2,
-        "so2": 9.4,
-        "co": 375.0,
-        "dust": 11.0,
-        "aqi": 118,
-        "wind": null,
-        "rain": null,
-        "humidity": null
-      },
-      {
-        "t": "2026-12-26T16:00",
-        "pm25": 16.0,
-        "pm10": 21.8,
-        "o3": 53.0,
-        "no2": 24.7,
-        "so2": 9.5,
-        "co": 462.0,
-        "dust": 7.0,
-        "aqi": 118,
-        "wind": null,
-        "rain": null,
-        "humidity": null
-      },
-      {
-        "t": "2026-12-26T17:00",
-        "pm25": 21.6,
-        "pm10": 25.9,
-        "o3": 41.0,
-        "no2": 33.1,
-        "so2": 10.8,
-        "co": 576.0,
-        "dust": 5.0,
-        "aqi": 118,
-        "wind": null,
-        "rain": null,
-        "humidity": null
-      },
-      {
-        "t": "2026-12-26T18:00",
-        "pm25": 33.5,
-        "pm10": 38.0,
-        "o3": 27.0,
-        "no2": 45.2,
-        "so2": 14.0,
-        "co": 743.0,
-        "dust": 4.0,
-        "aqi": 118,
-        "wind": null,
-        "rain": null,
-        "humidity": null
-      },
-      {
-        "t": "2026-12-26T19:00",
-        "pm25": 44.2,
-        "pm10": 48.4,
-        "o3": 11.0,
-        "no2": 59.2,
-        "so2": 18.4,
-        "co": 937.0,
-        "dust": 4.0,
-        "aqi": 119,
-        "wind": null,
-        "rain": null,
-        "humidity": null
-      },
-      {
-        "t": "2026-12-26T20:00",
-        "pm25": 44.8,
-        "pm10": 46.6,
-        "o3": 1.0,
-        "no2": 63.9,
-        "so2": 20.4,
-        "co": 1052.0,
-        "dust": 1.0,
-        "aqi": 121,
-        "wind": null,
-        "rain": null,
-        "humidity": null
-      },
-      {
-        "t": "2026-12-26T21:00",
-        "pm25": 51.6,
-        "pm10": 53.6,
-        "o3": 1.0,
-        "no2": 64.0,
-        "so2": 20.8,
-        "co": 1022.0,
-        "dust": 2.0,
-        "aqi": 123,
-        "wind": null,
-        "rain": null,
-        "humidity": null
-      },
-      {
-        "t": "2026-12-26T22:00",
-        "pm25": 52.3,
-        "pm10": 54.8,
-        "o3": 1.0,
-        "no2": 64.0,
-        "so2": 21.3,
-        "co": 914.0,
-        "dust": 2.0,
-        "aqi": 125,
-        "wind": null,
-        "rain": null,
-        "humidity": null
-      },
-      {
-        "t": "2026-12-26T23:00",
-        "pm25": 50.8,
-        "pm10": 54.1,
-        "o3": 1.0,
-        "no2": 63.4,
-        "so2": 21.2,
-        "co": 823.0,
-        "dust": 3.0,
-        "aqi": 126,
-        "wind": null,
-        "rain": null,
-        "humidity": null
-      },
       {
         "t": "2026-12-27T00:00",
         "pm25": 48.5,
@@ -555,9 +219,9 @@
         "co": 779.0,
         "dust": 4.0,
         "aqi": 127,
-        "wind": 10.4,
-        "rain": 0.0,
-        "humidity": 32
+        "wind": null,
+        "rain": null,
+        "humidity": null
       },
       {
         "t": "2026-12-27T01:00",
@@ -569,9 +233,9 @@
         "co": 753.0,
         "dust": 4.0,
         "aqi": 127,
-        "wind": 9.4,
-        "rain": 0.0,
-        "humidity": 35
+        "wind": null,
+        "rain": null,
+        "humidity": null
       },
       {
         "t": "2026-12-27T02:00",
@@ -583,9 +247,9 @@
         "co": 749.0,
         "dust": 4.0,
         "aqi": 127,
-        "wind": 10.2,
-        "rain": 0.0,
-        "humidity": 40
+        "wind": null,
+        "rain": null,
+        "humidity": null
       },
       {
         "t": "2026-12-27T03:00",
@@ -597,9 +261,9 @@
         "co": 789.0,
         "dust": 3.0,
         "aqi": 127,
-        "wind": 9.9,
-        "rain": 0.0,
-        "humidity": 42
+        "wind": null,
+        "rain": null,
+        "humidity": null
       },
       {
         "t": "2026-12-27T04:00",
@@ -611,9 +275,9 @@
         "co": 852.0,
         "dust": 3.0,
         "aqi": 126,
-        "wind": 10.0,
-        "rain": 0.0,
-        "humidity": 42
+        "wind": null,
+        "rain": null,
+        "humidity": null
       },
       {
         "t": "2026-12-27T05:00",
@@ -625,9 +289,9 @@
         "co": 879.0,
         "dust": 2.0,
         "aqi": 124,
-        "wind": 10.2,
-        "rain": 0.0,
-        "humidity": 41
+        "wind": null,
+        "rain": null,
+        "humidity": null
       },
       {
         "t": "2026-12-27T06:00",
@@ -639,9 +303,9 @@
         "co": 834.0,
         "dust": 2.0,
         "aqi": 123,
-        "wind": 11.4,
-        "rain": 0.0,
-        "humidity": 36
+        "wind": null,
+        "rain": null,
+        "humidity": null
       },
       {
         "t": "2026-12-27T07:00",
@@ -653,9 +317,9 @@
         "co": 755.0,
         "dust": 2.0,
         "aqi": 121,
-        "wind": 12.0,
-        "rain": 0.0,
-        "humidity": 32
+        "wind": null,
+        "rain": null,
+        "humidity": null
       },
       {
         "t": "2026-12-27T08:00",
@@ -667,9 +331,9 @@
         "co": 690.0,
         "dust": 3.0,
         "aqi": 120,
-        "wind": 13.3,
-        "rain": 0.0,
-        "humidity": 33
+        "wind": null,
+        "rain": null,
+        "humidity": null
       },
       {
         "t": "2026-12-27T09:00",
@@ -681,9 +345,9 @@
         "co": 670.0,
         "dust": 3.0,
         "aqi": 119,
-        "wind": 15.5,
-        "rain": 0.0,
-        "humidity": 27
+        "wind": null,
+        "rain": null,
+        "humidity": null
       },
       {
         "t": "2026-12-27T10:00",
@@ -695,9 +359,9 @@
         "co": 665.0,
         "dust": 2.0,
         "aqi": 118,
-        "wind": 14.1,
-        "rain": 0.0,
-        "humidity": 23
+        "wind": null,
+        "rain": null,
+        "humidity": null
       },
       {
         "t": "2026-12-27T11:00",
@@ -709,9 +373,9 @@
         "co": 640.0,
         "dust": 2.0,
         "aqi": 117,
-        "wind": 14.5,
-        "rain": 0.0,
-        "humidity": 18
+        "wind": null,
+        "rain": null,
+        "humidity": null
       },
       {
         "t": "2026-12-27T12:00",
@@ -723,9 +387,9 @@
         "co": 565.0,
         "dust": 2.0,
         "aqi": 118,
-        "wind": 16.0,
-        "rain": 0.0,
-        "humidity": 14
+        "wind": null,
+        "rain": null,
+        "humidity": null
       },
       {
         "t": "2026-12-27T13:00",
@@ -737,9 +401,9 @@
         "co": 469.0,
         "dust": 2.0,
         "aqi": 118,
-        "wind": 16.3,
-        "rain": 0.0,
-        "humidity": 12
+        "wind": null,
+        "rain": null,
+        "humidity": null
       },
       {
         "t": "2026-12-27T14:00",
@@ -751,9 +415,9 @@
         "co": 408.0,
         "dust": 2.0,
         "aqi": 118,
-        "wind": 14.3,
-        "rain": 0.0,
-        "humidity": 12
+        "wind": null,
+        "rain": null,
+        "humidity": null
       },
       {
         "t": "2026-12-27T15:00",
@@ -765,9 +429,9 @@
         "co": 411.0,
         "dust": 2.0,
         "aqi": 119,
-        "wind": 12.6,
-        "rain": 0.0,
-        "humidity": 12
+        "wind": null,
+        "rain": null,
+        "humidity": null
       },
       {
         "t": "2026-12-27T16:00",
@@ -779,9 +443,9 @@
         "co": 447.0,
         "dust": 1.0,
         "aqi": 119,
-        "wind": 9.1,
-        "rain": 0.0,
-        "humidity": 16
+        "wind": null,
+        "rain": null,
+        "humidity": null
       },
       {
         "t": "2026-12-27T17:00",
@@ -793,9 +457,9 @@
         "co": 485.0,
         "dust": 1.0,
         "aqi": 120,
-        "wind": 10.4,
-        "rain": 0.0,
-        "humidity": 19
+        "wind": null,
+        "rain": null,
+        "humidity": null
       },
       {
         "t": "2026-12-27T18:00",
@@ -807,9 +471,9 @@
         "co": 509.0,
         "dust": 1.0,
         "aqi": 122,
-        "wind": 11.4,
-        "rain": 0.0,
-        "humidity": 19
+        "wind": null,
+        "rain": null,
+        "humidity": null
       },
       {
         "t": "2026-12-27T19:00",
@@ -821,9 +485,9 @@
         "co": 534.0,
         "dust": 1.0,
         "aqi": 124,
-        "wind": 11.4,
-        "rain": 0.0,
-        "humidity": 18
+        "wind": null,
+        "rain": null,
+        "humidity": null
       },
       {
         "t": "2026-12-27T20:00",
@@ -835,9 +499,9 @@
         "co": 568.0,
         "dust": 1.0,
         "aqi": 127,
-        "wind": 11.9,
-        "rain": 0.0,
-        "humidity": 19
+        "wind": null,
+        "rain": null,
+        "humidity": null
       },
       {
         "t": "2026-12-27T21:00",
@@ -849,9 +513,9 @@
         "co": 620.0,
         "dust": 1.0,
         "aqi": 130,
-        "wind": 11.5,
-        "rain": 0.0,
-        "humidity": 21
+        "wind": null,
+        "rain": null,
+        "humidity": null
       },
       {
         "t": "2026-12-27T22:00",
@@ -863,9 +527,9 @@
         "co": 682.0,
         "dust": 1.0,
         "aqi": 132,
-        "wind": 9.8,
-        "rain": 0.0,
-        "humidity": 25
+        "wind": null,
+        "rain": null,
+        "humidity": null
       },
       {
         "t": "2026-12-27T23:00",
@@ -877,9 +541,9 @@
         "co": 732.0,
         "dust": 1.0,
         "aqi": 133,
-        "wind": 9.0,
-        "rain": 0.0,
-        "humidity": 29
+        "wind": null,
+        "rain": null,
+        "humidity": null
       },
       {
         "t": "2026-12-28T00:00",
@@ -891,9 +555,9 @@
         "co": 758.0,
         "dust": 1.0,
         "aqi": 136,
-        "wind": 8.6,
+        "wind": 8.9,
         "rain": 0.0,
-        "humidity": 34
+        "humidity": 41
       },
       {
         "t": "2026-12-28T01:00",
@@ -905,9 +569,9 @@
         "co": 774.0,
         "dust": 1.0,
         "aqi": 138,
-        "wind": 5.4,
+        "wind": 7.5,
         "rain": 0.0,
-        "humidity": 37
+        "humidity": 44
       },
       {
         "t": "2026-12-28T02:00",
@@ -919,9 +583,9 @@
         "co": 799.0,
         "dust": 1.0,
         "aqi": 140,
-        "wind": 7.5,
+        "wind": 8.6,
         "rain": 0.0,
-        "humidity": 39
+        "humidity": 46
       },
       {
         "t": "2026-12-28T03:00",
@@ -933,9 +597,9 @@
         "co": 852.0,
         "dust": 1.0,
         "aqi": 143,
-        "wind": 2.8,
+        "wind": 3.9,
         "rain": 0.0,
-        "humidity": 41
+        "humidity": 48
       },
       {
         "t": "2026-12-28T04:00",
@@ -949,7 +613,7 @@
         "aqi": 146,
         "wind": 3.6,
         "rain": 0.0,
-        "humidity": 40
+        "humidity": 48
       },
       {
         "t": "2026-12-28T05:00",
@@ -961,9 +625,9 @@
         "co": 949.0,
         "dust": 1.0,
         "aqi": 149,
-        "wind": 4.2,
+        "wind": 4.0,
         "rain": 0.0,
-        "humidity": 39
+        "humidity": 48
       },
       {
         "t": "2026-12-28T06:00",
@@ -975,9 +639,9 @@
         "co": 940.0,
         "dust": 0.0,
         "aqi": 151,
-        "wind": 10.4,
+        "wind": 10.7,
         "rain": 0.0,
-        "humidity": 34
+        "humidity": 45
       },
       {
         "t": "2026-12-28T07:00",
@@ -989,9 +653,9 @@
         "co": 902.0,
         "dust": 0.0,
         "aqi": 152,
-        "wind": 12.3,
+        "wind": 13.0,
         "rain": 0.0,
-        "humidity": 29
+        "humidity": 40
       },
       {
         "t": "2026-12-28T08:00",
@@ -1003,9 +667,9 @@
         "co": 843.0,
         "dust": 4.0,
         "aqi": 153,
-        "wind": 12.7,
+        "wind": 13.2,
         "rain": 0.0,
-        "humidity": 26
+        "humidity": 32
       },
       {
         "t": "2026-12-28T09:00",
@@ -1017,9 +681,9 @@
         "co": 752.0,
         "dust": 21.0,
         "aqi": 153,
-        "wind": 12.6,
+        "wind": 12.1,
         "rain": 0.0,
-        "humidity": 24
+        "humidity": 26
       },
       {
         "t": "2026-12-28T10:00",
@@ -1033,7 +697,7 @@
         "aqi": 153,
         "wind": 10.1,
         "rain": 0.0,
-        "humidity": 22
+        "humidity": 23
       },
       {
         "t": "2026-12-28T11:00",
@@ -1045,7 +709,7 @@
         "co": 541.0,
         "dust": 65.0,
         "aqi": 154,
-        "wind": 9.8,
+        "wind": 10.0,
         "rain": 0.0,
         "humidity": 21
       },
@@ -1059,7 +723,7 @@
         "co": 438.0,
         "dust": 80.0,
         "aqi": 154,
-        "wind": 9.8,
+        "wind": 10.6,
         "rain": 0.0,
         "humidity": 20
       },
@@ -1073,7 +737,7 @@
         "co": 348.0,
         "dust": 93.0,
         "aqi": 155,
-        "wind": 8.9,
+        "wind": 8.8,
         "rain": 0.0,
         "humidity": 19
       },
@@ -1087,9 +751,9 @@
         "co": 357.0,
         "dust": 99.0,
         "aqi": 156,
-        "wind": 7.3,
+        "wind": 7.8,
         "rain": 0.0,
-        "humidity": 19
+        "humidity": 20
       },
       {
         "t": "2026-12-28T15:00",
@@ -1101,9 +765,9 @@
         "co": 563.0,
         "dust": 95.0,
         "aqi": 157,
-        "wind": 6.4,
+        "wind": 6.1,
         "rain": 0.0,
-        "humidity": 21
+        "humidity": 22
       },
       {
         "t": "2026-12-28T16:00",
@@ -1115,9 +779,9 @@
         "co": 868.0,
         "dust": 85.0,
         "aqi": 158,
-        "wind": 4.4,
+        "wind": 3.5,
         "rain": 0.0,
-        "humidity": 32
+        "humidity": 38
       },
       {
         "t": "2026-12-28T17:00",
@@ -1129,9 +793,9 @@
         "co": 1058.0,
         "dust": 77.0,
         "aqi": 158,
-        "wind": 6.4,
+        "wind": 4.2,
         "rain": 0.0,
-        "humidity": 36
+        "humidity": 38
       },
       {
         "t": "2026-12-28T18:00",
@@ -1143,9 +807,9 @@
         "co": 1012.0,
         "dust": 74.0,
         "aqi": 159,
-        "wind": 8.1,
+        "wind": 7.3,
         "rain": 0.0,
-        "humidity": 38
+        "humidity": 37
       },
       {
         "t": "2026-12-28T19:00",
@@ -1157,9 +821,9 @@
         "co": 852.0,
         "dust": 72.0,
         "aqi": 160,
-        "wind": 8.9,
+        "wind": 8.3,
         "rain": 0.0,
-        "humidity": 40
+        "humidity": 38
       },
       {
         "t": "2026-12-28T20:00",
@@ -1171,9 +835,9 @@
         "co": 724.0,
         "dust": 70.0,
         "aqi": 161,
-        "wind": 9.4,
+        "wind": 9.3,
         "rain": 0.0,
-        "humidity": 41
+        "humidity": 40
       },
       {
         "t": "2026-12-28T21:00",
@@ -1185,9 +849,9 @@
         "co": 693.0,
         "dust": 68.0,
         "aqi": 162,
-        "wind": 8.6,
+        "wind": 9.3,
         "rain": 0.0,
-        "humidity": 42
+        "humidity": 44
       },
       {
         "t": "2026-12-28T22:00",
@@ -1199,9 +863,9 @@
         "co": 694.0,
         "dust": 66.0,
         "aqi": 163,
-        "wind": 8.2,
+        "wind": 9.2,
         "rain": 0.0,
-        "humidity": 43
+        "humidity": 46
       },
       {
         "t": "2026-12-28T23:00",
@@ -1213,287 +877,813 @@
         "co": 689.0,
         "dust": 64.0,
         "aqi": 164,
-        "wind": 7.8,
+        "wind": 8.5,
         "rain": 0.0,
-        "humidity": 45
+        "humidity": 47
+      },
+      {
+        "t": "2026-12-29T00:00",
+        "pm25": 87.3,
+        "pm10": 127.1,
+        "o3": 1.0,
+        "no2": 60.5,
+        "so2": 21.9,
+        "co": 657.0,
+        "dust": 64.0,
+        "aqi": 165,
+        "wind": 6.8,
+        "rain": 0.0,
+        "humidity": 48
+      },
+      {
+        "t": "2026-12-29T01:00",
+        "pm25": 85.0,
+        "pm10": 125.3,
+        "o3": 1.0,
+        "no2": 60.5,
+        "so2": 20.3,
+        "co": 617.0,
+        "dust": 64.0,
+        "aqi": 165,
+        "wind": 5.5,
+        "rain": 0.0,
+        "humidity": 49
+      },
+      {
+        "t": "2026-12-29T02:00",
+        "pm25": 85.2,
+        "pm10": 125.7,
+        "o3": 0.0,
+        "no2": 60.2,
+        "so2": 19.6,
+        "co": 591.0,
+        "dust": 64.0,
+        "aqi": 165,
+        "wind": 5.2,
+        "rain": 0.0,
+        "humidity": 50
+      },
+      {
+        "t": "2026-12-29T03:00",
+        "pm25": 88.2,
+        "pm10": 129.0,
+        "o3": 0.0,
+        "no2": 59.3,
+        "so2": 19.8,
+        "co": 557.0,
+        "dust": 64.0,
+        "aqi": 166,
+        "wind": 4.7,
+        "rain": 0.0,
+        "humidity": 52
+      },
+      {
+        "t": "2026-12-29T04:00",
+        "pm25": 93.4,
+        "pm10": 134.1,
+        "o3": 0.0,
+        "no2": 58.2,
+        "so2": 20.8,
+        "co": 535.0,
+        "dust": 64.0,
+        "aqi": 166,
+        "wind": 4.1,
+        "rain": 0.0,
+        "humidity": 53
+      },
+      {
+        "t": "2026-12-29T05:00",
+        "pm25": 99.4,
+        "pm10": 140.2,
+        "o3": 0.0,
+        "no2": 57.0,
+        "so2": 23.4,
+        "co": 610.0,
+        "dust": 64.0,
+        "aqi": 167,
+        "wind": 4.0,
+        "rain": 0.0,
+        "humidity": 55
+      },
+      {
+        "t": "2026-12-29T06:00",
+        "pm25": 107.8,
+        "pm10": 148.1,
+        "o3": 0.0,
+        "no2": 55.7,
+        "so2": 29.1,
+        "co": 891.0,
+        "dust": 64.0,
+        "aqi": 167,
+        "wind": 4.5,
+        "rain": 0.0,
+        "humidity": 57
+      },
+      {
+        "t": "2026-12-29T07:00",
+        "pm25": 126.2,
+        "pm10": 165.8,
+        "o3": 0.0,
+        "no2": 54.3,
+        "so2": 36.3,
+        "co": 1268.0,
+        "dust": 64.0,
+        "aqi": 168,
+        "wind": 5.0,
+        "rain": 0.0,
+        "humidity": 59
+      },
+      {
+        "t": "2026-12-29T08:00",
+        "pm25": 149.5,
+        "pm10": 188.6,
+        "o3": 1.0,
+        "no2": 53.6,
+        "so2": 40.8,
+        "co": 1496.0,
+        "dust": 61.0,
+        "aqi": 169,
+        "wind": 5.5,
+        "rain": 0.0,
+        "humidity": 59
+      },
+      {
+        "t": "2026-12-29T09:00",
+        "pm25": 148.5,
+        "pm10": 178.3,
+        "o3": 5.0,
+        "no2": 54.3,
+        "so2": 40.1,
+        "co": 1433.0,
+        "dust": 54.0,
+        "aqi": 171,
+        "wind": 5.2,
+        "rain": 0.0,
+        "humidity": 51
+      },
+      {
+        "t": "2026-12-29T10:00",
+        "pm25": 127.6,
+        "pm10": 149.0,
+        "o3": 10.0,
+        "no2": 55.6,
+        "so2": 36.8,
+        "co": 1221.0,
+        "dust": 45.0,
+        "aqi": 173,
+        "wind": 2.5,
+        "rain": 0.0,
+        "humidity": 41
+      },
+      {
+        "t": "2026-12-29T11:00",
+        "pm25": 97.8,
+        "pm10": 121.5,
+        "o3": 15.0,
+        "no2": 55.8,
+        "so2": 33.7,
+        "co": 1043.0,
+        "dust": 36.0,
+        "aqi": 175,
+        "wind": 2.3,
+        "rain": 0.0,
+        "humidity": 33
+      },
+      {
+        "t": "2026-12-29T12:00",
+        "pm25": 72.9,
+        "pm10": 96.2,
+        "o3": 22.0,
+        "no2": 52.9,
+        "so2": 31.6,
+        "co": 934.0,
+        "dust": 29.0,
+        "aqi": 176,
+        "wind": 3.1,
+        "rain": 0.0,
+        "humidity": 26
+      },
+      {
+        "t": "2026-12-29T13:00",
+        "pm25": 61.9,
+        "pm10": 82.2,
+        "o3": 29.0,
+        "no2": 48.9,
+        "so2": 29.8,
+        "co": 859.0,
+        "dust": 24.0,
+        "aqi": 177,
+        "wind": 3.2,
+        "rain": 0.0,
+        "humidity": 21
+      },
+      {
+        "t": "2026-12-29T14:00",
+        "pm25": 57.5,
+        "pm10": 73.6,
+        "o3": 31.0,
+        "no2": 48.3,
+        "so2": 29.3,
+        "co": 893.0,
+        "dust": 19.0,
+        "aqi": 177,
+        "wind": 3.6,
+        "rain": 0.0,
+        "humidity": 21
+      },
+      {
+        "t": "2026-12-29T15:00",
+        "pm25": 58.4,
+        "pm10": 72.2,
+        "o3": 24.0,
+        "no2": 54.6,
+        "so2": 30.7,
+        "co": 1103.0,
+        "dust": 16.0,
+        "aqi": 177,
+        "wind": 4.5,
+        "rain": 0.0,
+        "humidity": 23
+      },
+      {
+        "t": "2026-12-29T16:00",
+        "pm25": 71.7,
+        "pm10": 83.8,
+        "o3": 11.0,
+        "no2": 64.4,
+        "so2": 33.4,
+        "co": 1422.0,
+        "dust": 13.0,
+        "aqi": 178,
+        "wind": 4.1,
+        "rain": 0.0,
+        "humidity": 38
+      },
+      {
+        "t": "2026-12-29T17:00",
+        "pm25": 93.4,
+        "pm10": 106.2,
+        "o3": 2.0,
+        "no2": 71.9,
+        "so2": 36.9,
+        "co": 1728.0,
+        "dust": 11.0,
+        "aqi": 178,
+        "wind": 4.6,
+        "rain": 0.0,
+        "humidity": 38
+      },
+      {
+        "t": "2026-12-29T18:00",
+        "pm25": 114.3,
+        "pm10": 126.2,
+        "o3": 0.0,
+        "no2": 74.6,
+        "so2": 41.9,
+        "co": 2032.0,
+        "dust": 9.0,
+        "aqi": 179,
+        "wind": 5.6,
+        "rain": 0.0,
+        "humidity": 38
+      },
+      {
+        "t": "2026-12-29T19:00",
+        "pm25": 129.9,
+        "pm10": 140.6,
+        "o3": 0.0,
+        "no2": 75.0,
+        "so2": 47.7,
+        "co": 2322.0,
+        "dust": 7.0,
+        "aqi": 179,
+        "wind": 8.7,
+        "rain": 0.0,
+        "humidity": 38
+      },
+      {
+        "t": "2026-12-29T20:00",
+        "pm25": 143.4,
+        "pm10": 153.2,
+        "o3": 0.0,
+        "no2": 75.3,
+        "so2": 51.1,
+        "co": 2444.0,
+        "dust": 6.0,
+        "aqi": 180,
+        "wind": 9.6,
+        "rain": 0.0,
+        "humidity": 36
+      },
+      {
+        "t": "2026-12-29T21:00",
+        "pm25": 149.0,
+        "pm10": 158.3,
+        "o3": 0.0,
+        "no2": 76.4,
+        "so2": 50.7,
+        "co": 2268.0,
+        "dust": 5.0,
+        "aqi": 181,
+        "wind": 10.0,
+        "rain": 0.0,
+        "humidity": 34
+      },
+      {
+        "t": "2026-12-29T22:00",
+        "pm25": 143.4,
+        "pm10": 152.3,
+        "o3": 0.0,
+        "no2": 77.4,
+        "so2": 48.0,
+        "co": 1925.0,
+        "dust": 4.0,
+        "aqi": 183,
+        "wind": 10.1,
+        "rain": 0.0,
+        "humidity": 31
+      },
+      {
+        "t": "2026-12-29T23:00",
+        "pm25": 130.9,
+        "pm10": 138.8,
+        "o3": 0.0,
+        "no2": 77.5,
+        "so2": 44.5,
+        "co": 1647.0,
+        "dust": 3.0,
+        "aqi": 184,
+        "wind": 8.7,
+        "rain": 0.0,
+        "humidity": 30
       }
     ],
     "daily": {
       "time": [
-        "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
-        "2027-01-02"
+        "2027-01-02",
+        "2027-01-03"
       ],
       "weather_code": [
+        1,
+        3,
+        3,
+        85,
         0,
-        3,
-        3,
-        3,
-        51,
         0,
         0
       ],
       "temperature_2m_max": [
-        5.0,
+        5.4,
+        6.8,
         5.3,
-        6.9,
-        4.6,
-        1.1,
-        1.5,
-        3.5
+        1.3,
+        1.4,
+        3.5,
+        6.5
       ],
       "temperature_2m_min": [
-        -6.4,
-        -4.5,
-        -5.2,
-        -0.7,
-        -7.9,
-        -9.3,
-        -6.5
+        -4.0,
+        -4.9,
+        -0.1,
+        -7.6,
+        -9.2,
+        -5.3,
+        -3.6
       ],
       "precipitation_sum": [
         0.0,
         0.0,
         0.0,
+        0.2,
         0.0,
-        0.1,
         0.0,
         0.0
       ],
       "wind_speed_10m_max": [
-        16.3,
-        12.7,
-        9.8,
-        13.0,
-        26.8,
-        16.4,
-        12.5
+        13.2,
+        10.1,
+        12.1,
+        27.5,
+        17.0,
+        12.5,
+        12.4
       ]
     },
     "stations": [
+      {
+        "name": "沧州市泊头方圆小区",
+        "full_name": "Botou Fangyuan Community, Cangzhou (沧州市泊头方圆小区)",
+        "lat": 38.079,
+        "lon": 116.593,
+        "aqi": 157,
+        "level": "中度污染",
+        "uid": 9771,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
       {
         "name": "沧州市沧县黄递铺乡政府",
         "full_name": "Huangdipu Township Government, Jixian County, Cangzhou (沧州市沧县黄递铺乡政府)",
         "lat": 38.234,
         "lon": 116.673,
-        "aqi": 162,
+        "aqi": 153,
         "level": "中度污染",
         "uid": 9759,
-        "time": "2026-12-27T19:00:00+09:00"
+        "time": "2026-12-28T01:00:00+09:00"
       },
       {
-        "name": "夏津县夏津县市民中心",
-        "full_name": "Xiajin County Civic Center, Xiajin County (夏津县夏津县市民中心)",
-        "lat": 36.98425,
-        "lon": 116.005638,
-        "aqi": 151,
+        "name": "沧州市沧县汪家铺中学",
+        "full_name": "Yi County Wangjiapu Middle School, Cangzhou (沧州市沧县汪家铺中学)",
+        "lat": 38.262,
+        "lon": 116.922,
+        "aqi": 153,
         "level": "中度污染",
-        "uid": 10372,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "乐陵市乐陵市政府",
-        "full_name": "Leling City Government, Leling City (乐陵市乐陵市政府)",
-        "lat": 37.7298,
-        "lon": 117.215183,
-        "aqi": 139,
-        "level": "轻度污染",
-        "uid": 10376,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "夏津县夏津宾馆",
-        "full_name": "Xiajin Hotel, Xiajin County (夏津县夏津宾馆)",
-        "lat": 36.952799,
-        "lon": 116.004522,
-        "aqi": 127,
-        "level": "轻度污染",
-        "uid": 10371,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "沧州市南皮县环保局",
-        "full_name": "Nanpi County Environmental Protection Bureau, Cangzhou (沧州市南皮县环保局)",
-        "lat": 38.05,
-        "lon": 116.704,
-        "aqi": 124,
-        "level": "轻度污染",
-        "uid": 9766,
-        "time": "2026-12-27T19:00:00+09:00"
+        "uid": 9760,
+        "time": "2026-12-28T01:00:00+09:00"
       },
       {
         "name": "武城县武城县第四中学",
         "full_name": "Wucheng County No. 4 Middle School, Wucheng County (武城县武城县第四中学)",
         "lat": 37.195833,
         "lon": 116.057222,
-        "aqi": 122,
-        "level": "轻度污染",
+        "aqi": 151,
+        "level": "中度污染",
         "uid": 10374,
-        "time": "2026-12-27T20:00:00+09:00"
+        "time": "2026-12-28T01:00:00+09:00"
       },
       {
-        "name": "衡水市景县交通局",
-        "full_name": "Jingxian Transportation Bureau, Hengshui (衡水市景县交通局)",
-        "lat": 37.691,
-        "lon": 116.234,
-        "aqi": 119,
+        "name": "夏津县夏津县市民中心",
+        "full_name": "Xiajin County Civic Center, Xiajin County (夏津县夏津县市民中心)",
+        "lat": 36.98425,
+        "lon": 116.005638,
+        "aqi": 149,
         "level": "轻度污染",
-        "uid": 9786,
-        "time": "2026-12-27T19:00:00+09:00"
+        "uid": 10372,
+        "time": "2026-12-28T01:00:00+09:00"
       },
       {
-        "name": "商河县商河城区",
-        "full_name": "Shanghe District, Shanghe County (商河县商河城区)",
-        "lat": 37.316667,
-        "lon": 117.163889,
-        "aqi": 117,
+        "name": "衡水市枣强康城小区",
+        "full_name": "Zaoqiang Kangcheng Community, Hengshui (衡水市枣强康城小区)",
+        "lat": 37.509,
+        "lon": 115.704,
+        "aqi": 139,
         "level": "轻度污染",
-        "uid": 10251,
-        "time": "2026-12-27T20:00:00+09:00"
+        "uid": 9779,
+        "time": "2026-12-28T01:00:00+09:00"
       },
       {
-        "name": "平原县平原桃园宾馆",
-        "full_name": "Plain Taoyuan Hotel, Plain County (平原县平原桃园宾馆)",
-        "lat": 37.162222,
-        "lon": 116.456111,
-        "aqi": 114,
+        "name": "庆云县云天职业技术学院",
+        "full_name": "Yuntian Vocational and Technical College, Qingyun County (庆云县云天职业技术学院)",
+        "lat": 37.757222,
+        "lon": 117.370556,
+        "aqi": 139,
         "level": "轻度污染",
-        "uid": 10370,
-        "time": "2026-12-27T20:00:00+09:00"
+        "uid": 10364,
+        "time": "2026-12-28T01:00:00+09:00"
       },
       {
-        "name": "庆云县庆丰影音科技中心",
-        "full_name": "Qingfeng Audio and Video Technology Center, Qingyun County (庆云县庆丰影音科技中心)",
-        "lat": 37.779419,
-        "lon": 117.401028,
-        "aqi": 112,
+        "name": "沧州市东光县政府",
+        "full_name": "Dongguang County Government, Cangzhou (沧州市东光县政府)",
+        "lat": 37.889,
+        "lon": 116.537,
+        "aqi": 137,
         "level": "轻度污染",
-        "uid": 10363,
-        "time": "2026-12-27T20:00:00+09:00"
+        "uid": 9762,
+        "time": "2026-12-28T01:00:00+09:00"
       },
       {
-        "name": "平原县陵城琵琶湾公园",
-        "full_name": "Lingcheng Liwan Park, Plain County (平原县陵城琵琶湾公园)",
-        "lat": 37.163056,
-        "lon": 116.430833,
-        "aqi": 109,
+        "name": "沧州市孟村环境保护局",
+        "full_name": "Mengcun Environmental Protection Bureau, Cangzhou (沧州市孟村环境保护局)",
+        "lat": 38.045,
+        "lon": 117.098,
+        "aqi": 137,
         "level": "轻度污染",
-        "uid": 10369,
-        "time": "2026-12-27T20:00:00+09:00"
+        "uid": 9769,
+        "time": "2026-12-28T01:00:00+09:00"
       },
       {
-        "name": "陵城区陵城陵县一中",
-        "full_name": "Lingcheng Lingxian No.1 Middle School, Lingcheng District (陵城区陵城陵县一中)",
-        "lat": 37.348056,
-        "lon": 116.544167,
-        "aqi": 109,
+        "name": "武城县临盘齐鲁学院",
+        "full_name": "Qipan Qilu College, Wucheng County (武城县临盘齐鲁学院)",
+        "lat": 37.228611,
+        "lon": 116.085,
+        "aqi": 132,
         "level": "轻度污染",
-        "uid": 10360,
-        "time": "2026-12-27T20:00:00+09:00"
+        "uid": 10373,
+        "time": "2026-12-28T02:00:00+09:00"
       },
       {
-        "name": "商河县商河开发区",
-        "full_name": "Shanghe Development Zone, Shanghe County (商河县商河开发区)",
-        "lat": 37.264167,
-        "lon": 117.138611,
-        "aqi": 109,
+        "name": "夏津县夏津宾馆",
+        "full_name": "Xiajin Hotel, Xiajin County (夏津县夏津宾馆)",
+        "lat": 36.952799,
+        "lon": 116.004522,
+        "aqi": 132,
         "level": "轻度污染",
-        "uid": 10252,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "茌平县茌平环保局",
-        "full_name": "Muping Environmental Protection Bureau, Luanping County (茌平县茌平环保局)",
-        "lat": 36.586389,
-        "lon": 116.238889,
-        "aqi": 107,
-        "level": "轻度污染",
-        "uid": 10387,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "惠民县惠民武圣园",
-        "full_name": "Huimin Wusheng Park, Huimin County (惠民县惠民武圣园)",
-        "lat": 37.4925,
-        "lon": 117.490556,
-        "aqi": 107,
-        "level": "轻度污染",
-        "uid": 10404,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "德城区九衢泉纯净水厂",
-        "full_name": "Jiuyi Spring Pure Water Factory, Decheng District (德城区九衢泉纯净水厂)",
-        "lat": 37.449167,
-        "lon": 116.274722,
-        "aqi": 104,
-        "level": "轻度污染",
-        "uid": 10358,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "沧州市沧县城建局",
-        "full_name": "Cangxian Urban Construction Bureau, Cangzhou (沧州市沧县城建局)",
-        "lat": 38.299,
-        "lon": 116.885,
-        "aqi": 104,
-        "level": "轻度污染",
-        "uid": 685,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "德州监理站",
-        "full_name": "Supervision Station, Dezhou (德州监理站)",
-        "lat": 37.44888889,
-        "lon": 116.3188889,
-        "aqi": 102,
-        "level": "轻度污染",
-        "uid": 619,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "高唐县高唐普利花园",
-        "full_name": "gāo tángpǔlì huāyuán, Gaotang County (高唐县高唐普利花园)",
-        "lat": 36.841111,
-        "lon": 116.237222,
-        "aqi": 99,
-        "level": "良",
-        "uid": 10396,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "禹城市禹城市气象局",
-        "full_name": "yǔ chéngshì qìxiàng jú, Yucheng City (禹城市禹城市气象局)",
-        "lat": 36.927883,
-        "lon": 116.618922,
-        "aqi": 99,
-        "level": "良",
-        "uid": 10379,
-        "time": "2026-12-27T20:00:00+09:00"
+        "uid": 10371,
+        "time": "2026-12-28T01:00:00+09:00"
       },
       {
         "name": "陵城区陵城艺术中心",
         "full_name": "Lingcheng Art Center, Lingcheng District (陵城区陵城艺术中心)",
         "lat": 37.329209,
         "lon": 116.580961,
-        "aqi": 97,
-        "level": "良",
+        "aqi": 132,
+        "level": "轻度污染",
         "uid": 10359,
-        "time": "2026-12-27T20:00:00+09:00"
+        "time": "2026-12-28T02:00:00+09:00"
       },
       {
-        "name": "禹城市禹城党校",
-        "full_name": "Yucheng Party School, Yucheng City (禹城市禹城党校)",
-        "lat": 36.949722,
-        "lon": 116.655,
-        "aqi": 97,
+        "name": "德州监测站",
+        "full_name": "Monitoring station, Dezhou (德州监测站)",
+        "lat": 37.43222222,
+        "lon": 116.3713889,
+        "aqi": 129,
+        "level": "轻度污染",
+        "uid": 618,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "济阳县济阳开发区",
+        "full_name": "Jiyang Development Zone, Jiyang County (济阳县济阳开发区)",
+        "lat": 36.985833,
+        "lon": 117.155,
+        "aqi": 129,
+        "level": "轻度污染",
+        "uid": 10250,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "邯郸市邱县政府",
+        "full_name": "Qiu County Government, Handan (邯郸市邱县政府)",
+        "lat": 36.811,
+        "lon": 115.181,
+        "aqi": 129,
+        "level": "轻度污染",
+        "uid": 5619,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "沧州市南皮县环保局",
+        "full_name": "Nanpi County Environmental Protection Bureau, Cangzhou (沧州市南皮县环保局)",
+        "lat": 38.05,
+        "lon": 116.704,
+        "aqi": 127,
+        "level": "轻度污染",
+        "uid": 9766,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "临清市临清市气象局",
+        "full_name": "Linqing Municipal Meteorological Bureau, Linqing City (临清市临清市气象局)",
+        "lat": 36.811944,
+        "lon": 115.733056,
+        "aqi": 124,
+        "level": "轻度污染",
+        "uid": 10398,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "辛集市辛集采油五厂",
+        "full_name": "Xinji Oil Production Factory, Xinji (辛集市辛集采油五厂)",
+        "lat": 37.928,
+        "lon": 115.221,
+        "aqi": 124,
+        "level": "轻度污染",
+        "uid": 9670,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "辛集市辛集城管大队",
+        "full_name": "Xinji City Management Brigade, Xinji (辛集市辛集城管大队)",
+        "lat": 37.933,
+        "lon": 115.201,
+        "aqi": 122,
+        "level": "轻度污染",
+        "uid": 9669,
+        "time": "2026-12-28T00:00:00+09:00"
+      },
+      {
+        "name": "衡水市景县交通局",
+        "full_name": "Jingxian Transportation Bureau, Hengshui (衡水市景县交通局)",
+        "lat": 37.691,
+        "lon": 116.234,
+        "aqi": 122,
+        "level": "轻度污染",
+        "uid": 9786,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "茌平县茌平环保局",
+        "full_name": "Muping Environmental Protection Bureau, Luanping County (茌平县茌平环保局)",
+        "lat": 36.586389,
+        "lon": 116.238889,
+        "aqi": 122,
+        "level": "轻度污染",
+        "uid": 10387,
+        "time": "2026-12-28T02:00:00+09:00"
+      },
+      {
+        "name": "平原县陵城琵琶湾公园",
+        "full_name": "Lingcheng Liwan Park, Plain County (平原县陵城琵琶湾公园)",
+        "lat": 37.163056,
+        "lon": 116.430833,
+        "aqi": 122,
+        "level": "轻度污染",
+        "uid": 10369,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "德城区九衢泉纯净水厂",
+        "full_name": "Jiuyi Spring Pure Water Factory, Decheng District (德城区九衢泉纯净水厂)",
+        "lat": 37.449167,
+        "lon": 116.274722,
+        "aqi": 119,
+        "level": "轻度污染",
+        "uid": 10358,
+        "time": "2026-12-28T02:00:00+09:00"
+      },
+      {
+        "name": "惠民县惠民武圣园",
+        "full_name": "Huimin Wusheng Park, Huimin County (惠民县惠民武圣园)",
+        "lat": 37.4925,
+        "lon": 117.490556,
+        "aqi": 117,
+        "level": "轻度污染",
+        "uid": 10404,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "陵城区陵城陵县一中",
+        "full_name": "Lingcheng Lingxian No.1 Middle School, Lingcheng District (陵城区陵城陵县一中)",
+        "lat": 37.348056,
+        "lon": 116.544167,
+        "aqi": 117,
+        "level": "轻度污染",
+        "uid": 10360,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "商河县商河开发区",
+        "full_name": "Shanghe Development Zone, Shanghe County (商河县商河开发区)",
+        "lat": 37.264167,
+        "lon": 117.138611,
+        "aqi": 117,
+        "level": "轻度污染",
+        "uid": 10252,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "庆云县庆丰影音科技中心",
+        "full_name": "Qingfeng Audio and Video Technology Center, Qingyun County (庆云县庆丰影音科技中心)",
+        "lat": 37.779419,
+        "lon": 117.401028,
+        "aqi": 114,
+        "level": "轻度污染",
+        "uid": 10363,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "衡水市环境监测站",
+        "full_name": "Environmental Monitoring Station, Hengshui (衡水市环境监测站)",
+        "lat": 37.738,
+        "lon": 115.643,
+        "aqi": 112,
+        "level": "轻度污染",
+        "uid": 692,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "茌平县茌平县政府",
+        "full_name": "Luanping County Government, Luanping County (茌平县茌平县政府)",
+        "lat": 36.580556,
+        "lon": 116.248889,
+        "aqi": 112,
+        "level": "轻度污染",
+        "uid": 10389,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "衡水市深州市政府",
+        "full_name": "Shenzhou Municipal Government, Hengshui (衡水市深州市政府)",
+        "lat": 38,
+        "lon": 115.559,
+        "aqi": 112,
+        "level": "轻度污染",
+        "uid": 5688,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "济阳县济阳城区",
+        "full_name": "Jiyang City, Jiyang County (济阳县济阳城区)",
+        "lat": 36.971944,
+        "lon": 117.190833,
+        "aqi": 109,
+        "level": "轻度污染",
+        "uid": 10249,
+        "time": "2026-12-28T02:00:00+09:00"
+      },
+      {
+        "name": "乐陵市乐陵市政府",
+        "full_name": "Leling City Government, Leling City (乐陵市乐陵市政府)",
+        "lat": 37.7298,
+        "lon": 117.215183,
+        "aqi": 109,
+        "level": "轻度污染",
+        "uid": 10376,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "德州监理站",
+        "full_name": "Supervision Station, Dezhou (德州监理站)",
+        "lat": 37.44888889,
+        "lon": 116.3188889,
+        "aqi": 109,
+        "level": "轻度污染",
+        "uid": 619,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "德州儿童乐园",
+        "full_name": "Children's amuzment park, Dezhou (德州儿童乐园)",
+        "lat": 37.46638889,
+        "lon": 116.3061111,
+        "aqi": 107,
+        "level": "轻度污染",
+        "uid": 617,
+        "time": "2026-12-28T02:00:00+09:00"
+      },
+      {
+        "name": "宁津县宁津惠宁湖",
+        "full_name": "Ningjin Huining Lake, Ningjin County (宁津县宁津惠宁湖)",
+        "lat": 37.597456,
+        "lon": 116.756814,
+        "aqi": 107,
+        "level": "轻度污染",
+        "uid": 10361,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "平原县平原桃园宾馆",
+        "full_name": "Plain Taoyuan Hotel, Plain County (平原县平原桃园宾馆)",
+        "lat": 37.162222,
+        "lon": 116.456111,
+        "aqi": 107,
+        "level": "轻度污染",
+        "uid": 10370,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "石家庄市深泽华丽大楼",
+        "full_name": "D, Shijiazhuang (石家庄市深泽华丽大楼)",
+        "lat": 38.181,
+        "lon": 115.184,
+        "aqi": 107,
+        "level": "轻度污染",
+        "uid": 9655,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "德州",
+        "full_name": "Dezhou (德州)",
+        "lat": 37.434093,
+        "lon": 116.357465,
+        "aqi": 107,
+        "level": "轻度污染",
+        "uid": 1518,
+        "time": "2026-12-28T02:00:00+09:00"
+      },
+      {
+        "name": "邢台市威县双创园",
+        "full_name": "Weixian Shuangchuang Park, Xingtai (邢台市威县双创园)",
+        "lat": 36.984,
+        "lon": 115.317,
+        "aqi": 104,
+        "level": "轻度污染",
+        "uid": 9805,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "临邑县临盘先禾基地",
+        "full_name": "Linpan Xianhe Base, Linyi County (临邑县临盘先禾基地)",
+        "lat": 37.195333,
+        "lon": 116.775194,
+        "aqi": 99,
         "level": "良",
-        "uid": 10377,
-        "time": "2026-12-27T20:00:00+09:00"
+        "uid": 10365,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "宁津县宁津康宁湖公园",
+        "full_name": "Ningjin Kangning Lake Park, Ningjin County (宁津县宁津康宁湖公园)",
+        "lat": 37.627222,
+        "lon": 116.796667,
+        "aqi": 99,
+        "level": "良",
+        "uid": 10362,
+        "time": "2026-12-28T01:00:00+09:00"
       },
       {
         "name": "临邑县临邑供水公司第一水厂",
@@ -1503,207 +1693,127 @@
         "aqi": 97,
         "level": "良",
         "uid": 10366,
-        "time": "2026-12-27T20:00:00+09:00"
+        "time": "2026-12-28T01:00:00+09:00"
       },
       {
-        "name": "沧州市孟村环境保护局",
-        "full_name": "Mengcun Environmental Protection Bureau, Cangzhou (沧州市孟村环境保护局)",
-        "lat": 38.045,
-        "lon": 117.098,
-        "aqi": 95,
+        "name": "济南省种子仓库",
+        "full_name": "Provincial Seed Warehouse, Jinan (济南省种子仓库)",
+        "lat": 36.68527778,
+        "lon": 117.0602778,
+        "aqi": 97,
         "level": "良",
-        "uid": 9769,
-        "time": "2026-12-27T19:00:00+09:00"
+        "uid": 506,
+        "time": "2026-12-28T01:00:00+09:00"
       },
       {
-        "name": "衡水市枣强康城小区",
-        "full_name": "Zaoqiang Kangcheng Community, Hengshui (衡水市枣强康城小区)",
-        "lat": 37.509,
-        "lon": 115.704,
-        "aqi": 93,
+        "name": "禹城市禹城市气象局",
+        "full_name": "yǔ chéngshì qìxiàng jú, Yucheng City (禹城市禹城市气象局)",
+        "lat": 36.927883,
+        "lon": 116.618922,
+        "aqi": 97,
         "level": "良",
-        "uid": 9779,
-        "time": "2026-12-27T19:00:00+09:00"
+        "uid": 10379,
+        "time": "2026-12-28T01:00:00+09:00"
       },
       {
-        "name": "章丘市章丘开发区",
-        "full_name": "Zhangqiu Development Zone, Zhangqiu City (章丘市章丘开发区)",
-        "lat": 36.676389,
-        "lon": 117.512778,
-        "aqi": 93,
+        "name": "商河县商河城区",
+        "full_name": "Shanghe District, Shanghe County (商河县商河城区)",
+        "lat": 37.316667,
+        "lon": 117.163889,
+        "aqi": 91,
         "level": "良",
-        "uid": 10245,
-        "time": "2026-12-27T20:00:00+09:00"
+        "uid": 10251,
+        "time": "2026-12-28T01:00:00+09:00"
       },
       {
-        "name": "茌平县茌平县政府",
-        "full_name": "Luanping County Government, Luanping County (茌平县茌平县政府)",
-        "lat": 36.580556,
-        "lon": 116.248889,
+        "name": "齐河县齐河县第一中学",
+        "full_name": "Qihe County No. 1 Middle School, Qihe County (齐河县齐河县第一中学)",
+        "lat": 36.781666,
+        "lon": 116.741388,
         "aqi": 89,
         "level": "良",
-        "uid": 10389,
-        "time": "2026-12-27T20:00:00+09:00"
+        "uid": 10367,
+        "time": "2026-12-28T01:00:00+09:00"
       },
       {
-        "name": "庆云县云天职业技术学院",
-        "full_name": "Yuntian Vocational and Technical College, Qingyun County (庆云县云天职业技术学院)",
-        "lat": 37.757222,
-        "lon": 117.370556,
-        "aqi": 89,
-        "level": "良",
-        "uid": 10364,
-        "time": "2026-12-27T19:00:00+09:00"
-      },
-      {
-        "name": "临邑县临盘先禾基地",
-        "full_name": "Linpan Xianhe Base, Linyi County (临邑县临盘先禾基地)",
-        "lat": 37.195333,
-        "lon": 116.775194,
-        "aqi": 89,
-        "level": "良",
-        "uid": 10365,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "临清市临清市气象局",
-        "full_name": "Linqing Municipal Meteorological Bureau, Linqing City (临清市临清市气象局)",
-        "lat": 36.811944,
-        "lon": 115.733056,
-        "aqi": 89,
-        "level": "良",
-        "uid": 10398,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "德州儿童乐园",
-        "full_name": "Children's amuzment park, Dezhou (德州儿童乐园)",
-        "lat": 37.46638889,
-        "lon": 116.3061111,
+        "name": "沧州市沧县城建局",
+        "full_name": "Cangxian Urban Construction Bureau, Cangzhou (沧州市沧县城建局)",
+        "lat": 38.299,
+        "lon": 116.885,
         "aqi": 87,
         "level": "良",
-        "uid": 617,
-        "time": "2026-12-27T20:00:00+09:00"
+        "uid": 685,
+        "time": "2026-12-28T01:00:00+09:00"
       },
       {
-        "name": "德州",
-        "full_name": "Dezhou (德州)",
-        "lat": 37.434093,
-        "lon": 116.357465,
-        "aqi": 87,
-        "level": "良",
-        "uid": 1518,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "武城县临盘齐鲁学院",
-        "full_name": "Qipan Qilu College, Wucheng County (武城县临盘齐鲁学院)",
-        "lat": 37.228611,
-        "lon": 116.085,
+        "name": "禹城市禹城党校",
+        "full_name": "Yucheng Party School, Yucheng City (禹城市禹城党校)",
+        "lat": 36.949722,
+        "lon": 116.655,
         "aqi": 85,
         "level": "良",
-        "uid": 10373,
-        "time": "2026-12-27T19:00:00+09:00"
-      },
-      {
-        "name": "济阳县济阳城区",
-        "full_name": "Jiyang City, Jiyang County (济阳县济阳城区)",
-        "lat": 36.971944,
-        "lon": 117.190833,
-        "aqi": 85,
-        "level": "良",
-        "uid": 10249,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "沧州市东光县政府",
-        "full_name": "Dongguang County Government, Cangzhou (沧州市东光县政府)",
-        "lat": 37.889,
-        "lon": 116.537,
-        "aqi": 82,
-        "level": "良",
-        "uid": 9762,
-        "time": "2026-12-27T19:00:00+09:00"
-      },
-      {
-        "name": "石家庄市深泽华丽大楼",
-        "full_name": "D, Shijiazhuang (石家庄市深泽华丽大楼)",
-        "lat": 38.181,
-        "lon": 115.184,
-        "aqi": 82,
-        "level": "良",
-        "uid": 9655,
-        "time": "2026-12-27T19:00:00+09:00"
-      },
-      {
-        "name": "济阳县济阳开发区",
-        "full_name": "Jiyang Development Zone, Jiyang County (济阳县济阳开发区)",
-        "lat": 36.985833,
-        "lon": 117.155,
-        "aqi": 80,
-        "level": "良",
-        "uid": 10250,
-        "time": "2026-12-27T18:00:00+09:00"
-      },
-      {
-        "name": "沧州市泊头方圆小区",
-        "full_name": "Botou Fangyuan Community, Cangzhou (沧州市泊头方圆小区)",
-        "lat": 38.079,
-        "lon": 116.593,
-        "aqi": 80,
-        "level": "良",
-        "uid": 9771,
-        "time": "2026-12-27T19:00:00+09:00"
-      },
-      {
-        "name": "章丘市章丘城区",
-        "full_name": "Zhangqiucheng District, Zhangqiu City (章丘市章丘城区)",
-        "lat": 36.687222,
-        "lon": 117.5375,
-        "aqi": 78,
-        "level": "良",
-        "uid": 10244,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "衡水市深州市政府",
-        "full_name": "Shenzhou Municipal Government, Hengshui (衡水市深州市政府)",
-        "lat": 38,
-        "lon": 115.559,
-        "aqi": 78,
-        "level": "良",
-        "uid": 5688,
-        "time": "2026-12-27T19:00:00+09:00"
-      },
-      {
-        "name": "济南山东建筑大学",
-        "full_name": "Shandong Architecture University, Jinan (济南山东建筑大学)",
-        "lat": 36.68138889,
-        "lon": 117.1858333,
-        "aqi": 78,
-        "level": "良",
-        "uid": 507,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "宁津县宁津康宁湖公园",
-        "full_name": "Ningjin Kangning Lake Park, Ningjin County (宁津县宁津康宁湖公园)",
-        "lat": 37.627222,
-        "lon": 116.796667,
-        "aqi": 78,
-        "level": "良",
-        "uid": 10362,
-        "time": "2026-12-27T20:00:00+09:00"
+        "uid": 10377,
+        "time": "2026-12-28T01:00:00+09:00"
       },
       {
         "name": "济南兰翔技校",
         "full_name": "Lanxiang technical school, Jinan (济南兰翔技校)",
         "lat": 36.70027778,
         "lon": 116.9477778,
-        "aqi": 78,
+        "aqi": 85,
         "level": "良",
         "uid": 504,
-        "time": "2026-12-27T20:00:00+09:00"
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "济南长清区委党校",
+        "full_name": "Changqing District Communist Party School, Jinan (济南长清区委党校)",
+        "lat": 36.54861111,
+        "lon": 116.7651667,
+        "aqi": 82,
+        "level": "良",
+        "uid": 510,
+        "time": "2026-12-28T02:00:00+09:00"
+      },
+      {
+        "name": "衡水",
+        "full_name": "Hengshui (衡水)",
+        "lat": 37.73892,
+        "lon": 115.670177,
+        "aqi": 80,
+        "level": "良",
+        "uid": 1464,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "衡水市电机北厂",
+        "full_name": "Electrical Machine North Factory, Hengshui (衡水市电机北厂)",
+        "lat": 37.758,
+        "lon": 115.695,
+        "aqi": 80,
+        "level": "良",
+        "uid": 693,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "衡水市滨湖新区管委会",
+        "full_name": "Binhu New District Management Committee, Hengshui (衡水市滨湖新区管委会)",
+        "lat": 37.648,
+        "lon": 115.65,
+        "aqi": 80,
+        "level": "良",
+        "uid": 9778,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "济南开发区",
+        "full_name": "BDA, Jinan (济南开发区)",
+        "lat": 36.68538889,
+        "lon": 117.1247222,
+        "aqi": 80,
+        "level": "良",
+        "uid": 511,
+        "time": "2026-12-28T02:00:00+09:00"
       },
       {
         "name": "齐河县齐河县烈士纪念馆",
@@ -1713,167 +1823,107 @@
         "aqi": 78,
         "level": "良",
         "uid": 10368,
-        "time": "2026-12-27T19:00:00+09:00"
+        "time": "2026-12-28T02:00:00+09:00"
       },
       {
-        "name": "沧州市沧州市环保局",
-        "full_name": "Municipal EPB, Cangzhou (沧州市沧州市环保局)",
-        "lat": 38.323,
-        "lon": 116.871,
+        "name": "章丘市章丘开发区",
+        "full_name": "Zhangqiu Development Zone, Zhangqiu City (章丘市章丘开发区)",
+        "lat": 36.676389,
+        "lon": 117.512778,
         "aqi": 76,
         "level": "良",
-        "uid": 684,
-        "time": "2026-12-27T20:00:00+09:00"
+        "uid": 10245,
+        "time": "2026-12-28T01:00:00+09:00"
       },
       {
-        "name": "邯郸市邱县政府",
-        "full_name": "Qiu County Government, Handan (邯郸市邱县政府)",
-        "lat": 36.811,
-        "lon": 115.181,
+        "name": "济南市监测站",
+        "full_name": "City Monitoring Station, Jinan (济南市监测站)",
+        "lat": 36.66222222,
+        "lon": 117.0486111,
         "aqi": 76,
         "level": "良",
-        "uid": 5619,
-        "time": "2026-12-27T19:00:00+09:00"
-      },
-      {
-        "name": "齐河县齐河县第一中学",
-        "full_name": "Qihe County No. 1 Middle School, Qihe County (齐河县齐河县第一中学)",
-        "lat": 36.781666,
-        "lon": 116.741388,
-        "aqi": 76,
-        "level": "良",
-        "uid": 10367,
-        "time": "2026-12-27T19:00:00+09:00"
-      },
-      {
-        "name": "德州监测站",
-        "full_name": "Monitoring station, Dezhou (德州监测站)",
-        "lat": 37.43222222,
-        "lon": 116.3713889,
-        "aqi": 76,
-        "level": "良",
-        "uid": 618,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "济南省种子仓库",
-        "full_name": "Provincial Seed Warehouse, Jinan (济南省种子仓库)",
-        "lat": 36.68527778,
-        "lon": 117.0602778,
-        "aqi": 76,
-        "level": "良",
-        "uid": 506,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "衡水",
-        "full_name": "Hengshui (衡水)",
-        "lat": 37.73892,
-        "lon": 115.670177,
-        "aqi": 74,
-        "level": "良",
-        "uid": 1464,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "衡水市电机北厂",
-        "full_name": "Electrical Machine North Factory, Hengshui (衡水市电机北厂)",
-        "lat": 37.758,
-        "lon": 115.695,
-        "aqi": 74,
-        "level": "良",
-        "uid": 693,
-        "time": "2026-12-27T20:00:00+09:00"
+        "uid": 497,
+        "time": "2026-12-28T01:00:00+09:00"
       },
       {
         "name": "济南农科所",
         "full_name": "Agriculture Science Institute, Jinan (济南农科所)",
         "lat": 36.663,
         "lon": 116.945,
-        "aqi": 74,
+        "aqi": 76,
         "level": "良",
         "uid": 502,
-        "time": "2026-12-27T20:00:00+09:00"
+        "time": "2026-12-28T02:00:00+09:00"
+      },
+      {
+        "name": "济南",
+        "full_name": "Jinan (济南)",
+        "lat": 36.650997,
+        "lon": 117.120497,
+        "aqi": 76,
+        "level": "良",
+        "uid": 1505,
+        "time": "2026-12-28T01:00:00+09:00"
       },
       {
         "name": "济南机床二厂",
         "full_name": "Jīchuáng èr chǎng, Jinan (济南机床二厂)",
         "lat": 36.64088889,
         "lon": 116.9427778,
-        "aqi": 72,
+        "aqi": 74,
         "level": "良",
         "uid": 503,
-        "time": "2026-12-27T20:00:00+09:00"
+        "time": "2026-12-28T02:00:00+09:00"
       },
       {
-        "name": "辛集市辛集采油五厂",
-        "full_name": "Xinji Oil Production Factory, Xinji (辛集市辛集采油五厂)",
-        "lat": 37.928,
-        "lon": 115.221,
+        "name": "高唐县高唐普利花园",
+        "full_name": "gāo tángpǔlì huāyuán, Gaotang County (高唐县高唐普利花园)",
+        "lat": 36.841111,
+        "lon": 116.237222,
+        "aqi": 74,
+        "level": "良",
+        "uid": 10396,
+        "time": "2026-12-28T02:00:00+09:00"
+      },
+      {
+        "name": "济南山东建筑大学",
+        "full_name": "Shandong Architecture University, Jinan (济南山东建筑大学)",
+        "lat": 36.68138889,
+        "lon": 117.1858333,
         "aqi": 72,
         "level": "良",
-        "uid": 9670,
-        "time": "2026-12-27T19:00:00+09:00"
+        "uid": 507,
+        "time": "2026-12-28T01:00:00+09:00"
       },
       {
         "name": "济南泉城广场",
         "full_name": "Quancheng Plaza, Jinan (济南泉城广场)",
         "lat": 36.66138889,
         "lon": 117.0211111,
-        "aqi": 70,
+        "aqi": 72,
         "level": "良",
         "uid": 499,
-        "time": "2026-12-27T20:00:00+09:00"
+        "time": "2026-12-28T01:00:00+09:00"
       },
       {
         "name": "济南山东鲁能",
         "full_name": "Shāndōng lǔnéng, Jinan (济南山东鲁能)",
         "lat": 36.59277778,
         "lon": 117.0241667,
-        "aqi": 70,
+        "aqi": 72,
         "level": "良",
         "uid": 501,
-        "time": "2026-12-27T20:00:00+09:00"
+        "time": "2026-12-28T01:00:00+09:00"
       },
       {
-        "name": "邢台市威县双创园",
-        "full_name": "Weixian Shuangchuang Park, Xingtai (邢台市威县双创园)",
-        "lat": 36.984,
-        "lon": 115.317,
-        "aqi": 70,
-        "level": "良",
-        "uid": 9805,
-        "time": "2026-12-27T19:00:00+09:00"
-      },
-      {
-        "name": "衡水市环境监测站",
-        "full_name": "Environmental Monitoring Station, Hengshui (衡水市环境监测站)",
-        "lat": 37.738,
-        "lon": 115.643,
-        "aqi": 70,
-        "level": "良",
-        "uid": 692,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "济南山东经济学院",
-        "full_name": "Shandong Institute of Economics, Jinan (济南山东经济学院)",
-        "lat": 36.63777778,
-        "lon": 117.0688889,
-        "aqi": 70,
-        "level": "良",
-        "uid": 498,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "济南科干所",
-        "full_name": "Kegansuo, Jinan (济南科干所)",
-        "lat": 36.61138889,
-        "lon": 116.9880556,
+        "name": "章丘市章丘城区",
+        "full_name": "Zhangqiucheng District, Zhangqiu City (章丘市章丘城区)",
+        "lat": 36.687222,
+        "lon": 117.5375,
         "aqi": 68,
         "level": "良",
-        "uid": 500,
-        "time": "2026-12-27T20:00:00+09:00"
+        "uid": 10244,
+        "time": "2026-12-28T01:00:00+09:00"
       },
       {
         "name": "衡水市冀州区地表水厂",
@@ -1883,156 +1933,106 @@
         "aqi": 68,
         "level": "良",
         "uid": 9789,
-        "time": "2026-12-27T19:00:00+09:00"
+        "time": "2026-12-28T00:00:00+09:00"
       },
       {
-        "name": "济南市监测站",
-        "full_name": "City Monitoring Station, Jinan (济南市监测站)",
-        "lat": 36.66222222,
-        "lon": 117.0486111,
-        "aqi": 65,
+        "name": "济南山东经济学院",
+        "full_name": "Shandong Institute of Economics, Jinan (济南山东经济学院)",
+        "lat": 36.63777778,
+        "lon": 117.0688889,
+        "aqi": 68,
         "level": "良",
-        "uid": 497,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "济南",
-        "full_name": "Jinan (济南)",
-        "lat": 36.650997,
-        "lon": 117.120497,
-        "aqi": 65,
-        "level": "良",
-        "uid": 1505,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "辛集市辛集城管大队",
-        "full_name": "Xinji City Management Brigade, Xinji (辛集市辛集城管大队)",
-        "lat": 37.933,
-        "lon": 115.201,
-        "aqi": 63,
-        "level": "良",
-        "uid": 9669,
-        "time": "2026-12-27T19:00:00+09:00"
-      },
-      {
-        "name": "济南开发区",
-        "full_name": "BDA, Jinan (济南开发区)",
-        "lat": 36.68538889,
-        "lon": 117.1247222,
-        "aqi": 63,
-        "level": "良",
-        "uid": 511,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "宁津县宁津惠宁湖",
-        "full_name": "Ningjin Huining Lake, Ningjin County (宁津县宁津惠宁湖)",
-        "lat": 37.597456,
-        "lon": 116.756814,
-        "aqi": 61,
-        "level": "良",
-        "uid": 10361,
-        "time": "2026-12-27T18:00:00+09:00"
-      },
-      {
-        "name": "历下区高新学校",
-        "full_name": "High school, Lixia District (历下区高新学校)",
-        "lat": 36.64611111,
-        "lon": 117.1655556,
-        "aqi": 61,
-        "level": "良",
-        "uid": 10242,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "沧州市电视转播站",
-        "full_name": "TV Broadcast Station, Cangzhou (沧州市电视转播站)",
-        "lat": 38.325,
-        "lon": 116.858,
-        "aqi": 61,
-        "level": "良",
-        "uid": 686,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "沧州",
-        "full_name": "Cangzhou (沧州)",
-        "lat": 38.304477,
-        "lon": 116.838835,
-        "aqi": 61,
-        "level": "良",
-        "uid": 1462,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "高新区商职学院",
-        "full_name": "Business college, High-tech zone (高新区商职学院)",
-        "lat": 36.635446,
-        "lon": 117.265095,
-        "aqi": 59,
-        "level": "良",
-        "uid": 10246,
-        "time": "2026-12-27T20:00:00+09:00"
-      },
-      {
-        "name": "济南长清区委党校",
-        "full_name": "Changqing District Communist Party School, Jinan (济南长清区委党校)",
-        "lat": 36.54861111,
-        "lon": 116.7651667,
-        "aqi": 59,
-        "level": "良",
-        "uid": 510,
-        "time": "2026-12-27T20:00:00+09:00"
+        "uid": 498,
+        "time": "2026-12-28T02:00:00+09:00"
       },
       {
         "name": "沧州市河北水利电力学院",
         "full_name": "Hebei Institute of Water Conservancy and Electric Power, Cangzhou (沧州市河北水利电力学院)",
         "lat": 38.295,
         "lon": 116.801,
-        "aqi": 57,
+        "aqi": 67,
         "level": "良",
         "uid": 9758,
-        "time": "2026-12-27T20:00:00+09:00"
+        "time": "2026-12-28T01:00:00+09:00"
       },
       {
-        "name": "沧州市沧县汪家铺中学",
-        "full_name": "Yi County Wangjiapu Middle School, Cangzhou (沧州市沧县汪家铺中学)",
-        "lat": 38.262,
-        "lon": 116.922,
-        "aqi": 55,
+        "name": "高新区商职学院",
+        "full_name": "Business college, High-tech zone (高新区商职学院)",
+        "lat": 36.635446,
+        "lon": 117.265095,
+        "aqi": 65,
         "level": "良",
-        "uid": 9760,
-        "time": "2026-12-27T19:00:00+09:00"
+        "uid": 10246,
+        "time": "2026-12-28T01:00:00+09:00"
       },
       {
-        "name": "衡水市滨湖新区管委会",
-        "full_name": "Binhu New District Management Committee, Hengshui (衡水市滨湖新区管委会)",
-        "lat": 37.648,
-        "lon": 115.65,
-        "aqi": 50,
-        "level": "优",
-        "uid": 9778,
-        "time": "2026-12-27T19:00:00+09:00"
+        "name": "济南科干所",
+        "full_name": "Kegansuo, Jinan (济南科干所)",
+        "lat": 36.61138889,
+        "lon": 116.9880556,
+        "aqi": 65,
+        "level": "良",
+        "uid": 500,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "沧州市沧州市环保局",
+        "full_name": "Municipal EPB, Cangzhou (沧州市沧州市环保局)",
+        "lat": 38.323,
+        "lon": 116.871,
+        "aqi": 63,
+        "level": "良",
+        "uid": 684,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "沧州",
+        "full_name": "Cangzhou (沧州)",
+        "lat": 38.304477,
+        "lon": 116.838835,
+        "aqi": 60,
+        "level": "良",
+        "uid": 1462,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "沧州市电视转播站",
+        "full_name": "TV Broadcast Station, Cangzhou (沧州市电视转播站)",
+        "lat": 38.325,
+        "lon": 116.858,
+        "aqi": 60,
+        "level": "良",
+        "uid": 686,
+        "time": "2026-12-28T01:00:00+09:00"
+      },
+      {
+        "name": "历下区高新学校",
+        "full_name": "High school, Lixia District (历下区高新学校)",
+        "lat": 36.64611111,
+        "lon": 117.1655556,
+        "aqi": 57,
+        "level": "良",
+        "uid": 10242,
+        "time": "2026-12-28T01:00:00+09:00"
       }
     ],
-    "generated_at": "2026-12-27T19:56:27+08:00",
+    "generated_at": "2026-12-28T01:27:35+08:00",
     "region": {
       "available": true,
       "level": "一般",
       "adjust": 0,
-      "median_aqi": 65,
-      "max_aqi": 76,
+      "median_aqi": 76,
+      "max_aqi": 97,
       "hot_count": 0,
       "city_count": 11,
       "beijing": {
-        "aqi": 76,
+        "aqi": 53,
         "level": "良"
       },
       "trend": {
         "direction": "worsening",
-        "delta_pct": 55.5,
-        "pm25_24h": 85.9
+        "delta_pct": 57.2,
+        "pm25_24h": 99.1
       },
       "cities": [
         {
@@ -2041,11 +2041,11 @@
           "lat": 39.9,
           "lon": 116.41,
           "core": true,
-          "aqi": 76,
+          "aqi": 53,
           "level": "良",
-          "time": "2026-12-27 19:00:00",
-          "pm25_now": 136.3,
-          "pm25_24h": 142.1
+          "time": "2026-12-28 01:00:00",
+          "pm25_now": 134.0,
+          "pm25_24h": 146.3
         },
         {
           "key": "tianjin",
@@ -2056,8 +2056,8 @@
           "aqi": 63,
           "level": "良",
           "time": "2026-12-25 09:00:00",
-          "pm25_now": 74.0,
-          "pm25_24h": 115.1
+          "pm25_now": 89.7,
+          "pm25_24h": 119.9
         },
         {
           "key": "langfang",
@@ -2065,11 +2065,11 @@
           "lat": 39.54,
           "lon": 116.68,
           "core": true,
-          "aqi": 61,
+          "aqi": 91,
           "level": "良",
-          "time": "2026-12-27 18:00:00",
-          "pm25_now": 63.1,
-          "pm25_24h": 85.8
+          "time": "2026-12-27 23:00:00",
+          "pm25_now": 70.0,
+          "pm25_24h": 89.2
         },
         {
           "key": "tangshan",
@@ -2077,11 +2077,11 @@
           "lat": 39.63,
           "lon": 118.18,
           "core": true,
-          "aqi": 63,
+          "aqi": 89,
           "level": "良",
-          "time": "2026-12-27 18:00:00",
-          "pm25_now": 45.7,
-          "pm25_24h": 61.6
+          "time": "2026-12-27 23:00:00",
+          "pm25_now": 50.7,
+          "pm25_24h": 65.1
         },
         {
           "key": "baoding",
@@ -2089,82 +2089,82 @@
           "lat": 38.87,
           "lon": 115.46,
           "core": true,
-          "aqi": 42,
-          "level": "优",
-          "time": "2026-12-27 19:00:00",
-          "pm25_now": 46.1,
-          "pm25_24h": 78.8
+          "aqi": 63,
+          "level": "良",
+          "time": "2026-12-28 00:00:00",
+          "pm25_now": 57.2,
+          "pm25_24h": 89.9
         },
         {
           "key": "shijiazhuang",
           "name": "石家庄",
           "lat": 38.04,
           "lon": 114.51,
-          "aqi": 68,
+          "aqi": 63,
           "level": "良",
-          "time": "2026-12-27 19:00:00",
-          "pm25_now": 28.7,
-          "pm25_24h": 62.0
+          "time": "2026-12-28 00:00:00",
+          "pm25_now": 36.6,
+          "pm25_24h": 88.8
         },
         {
           "key": "hengshui",
           "name": "衡水",
           "lat": 37.74,
           "lon": 115.67,
-          "aqi": 74,
+          "aqi": 80,
           "level": "良",
-          "time": "2026-12-27 19:00:00",
-          "pm25_now": 46.4,
-          "pm25_24h": 79.6
+          "time": "2026-12-28 00:00:00",
+          "pm25_now": 50.7,
+          "pm25_24h": 90.1
         },
         {
           "key": "cangzhou",
           "name": "沧州",
           "lat": 38.3,
           "lon": 116.84,
-          "aqi": 61,
+          "aqi": 60,
           "level": "良",
-          "time": "2026-12-27 19:00:00",
-          "pm25_now": 43.5,
-          "pm25_24h": 76.5
+          "time": "2026-12-28 00:00:00",
+          "pm25_now": 55.3,
+          "pm25_24h": 75.7
         },
         {
           "key": "xingtai",
           "name": "邢台",
           "lat": 37.07,
           "lon": 114.5,
-          "aqi": 65,
+          "aqi": 85,
           "level": "良",
-          "time": "2026-12-27 19:00:00",
-          "pm25_now": 59.1,
-          "pm25_24h": 66.7
+          "time": "2026-12-28 00:00:00",
+          "pm25_now": 49.4,
+          "pm25_24h": 88.9
         },
         {
           "key": "handan",
           "name": "邯郸",
           "lat": 36.63,
           "lon": 114.54,
-          "aqi": 65,
+          "aqi": 97,
           "level": "良",
-          "time": "2026-12-27 19:00:00",
-          "pm25_now": 59.1,
-          "pm25_24h": 73.7
+          "time": "2026-12-28 00:00:00",
+          "pm25_now": 46.8,
+          "pm25_24h": 111.4
         },
         {
           "key": "jinan",
           "name": "济南",
           "lat": 36.65,
           "lon": 117.12,
-          "aqi": 65,
+          "aqi": 76,
           "level": "良",
-          "time": "2026-12-27 19:00:00",
-          "pm25_now": 53.0,
-          "pm25_24h": 102.6
+          "time": "2026-12-28 00:00:00",
+          "pm25_now": 60.4,
+          "pm25_24h": 125.0
         }
       ],
-      "note": "区域 11 城中位 AQI 65，0 城达中度污染以上（北京 76）",
+      "note": "区域 11 城中位 AQI 76，0 城达中度污染以上（北京 53）",
       "source": "WAQI 城市实况 + Open-Meteo 区域 PM2.5 预报",
-      "generated_at": "2026-12-27T19:56:29+08:00"
+      "generated_at": "2026-12-28T01:27:37+08:00"
     },
     "beijing": {
       "available": true,
@@ -2173,7 +2173,7 @@
       "started_at": "2026-11-09T00:00+08:00",
       "ended_at": "2026-11-15T00:00+08:00",
       "days": 6,
-      "elapsed_days": 42,
+      "elapsed_days": 43,
       "latest": {
         "title": "市空气重污染应急指挥部办公室于2026年11月14日24时解除空气重污染橙色预警",
         "url": "https://yjglj.beijing.gov.cn/art/2026/11/15/art_2472_693588.html",
@@ -2353,7 +2353,7 @@
       "total": 23,
       "source": "北京市应急管理局 · 预警信息",
       "url": "https://yjglj.beijing.gov.cn/col/col2472/index.html",
-      "generated_at": "2026-12-27T19:56:32+08:00",
+      "generated_at": "2026-12-28T01:27:39+08:00",
       "history": {
         "available": true,
         "pairs": [
@@ -2422,7 +2422,7 @@
         },
         "window_days": 3,
         "note": "共 4 次与德州启动日相差 ≤3 天的可比过程（两端齐全 3 次）",
-        "generated_at": "2026-12-27T19:56:36+08:00"
+        "generated_at": "2026-12-28T01:27:43+08:00"
       },
       "signal": "both_closed",
       "signal_label": "两地均已解除",
@@ -2454,7 +2454,7 @@
         },
         "start_lag_days": 46,
         "end_lag_days": 40,
-        "beijing_lifted_days": 42,
+        "beijing_lifted_days": 43,
         "dezhou": {
           "state": "terminated",
           "started_at": "2026-12-25T12:00+08:00",
@@ -2533,7 +2533,7 @@
   "analysis": {
     "engine": "rules",
     "headline": "应急响应已终止，供应商限产要求解除",
-    "summary_md": "### 今日态势\n德州市于 **2026-12-25** 发布公告《关于终止重污染天气应急响应的通知》，预警级别为 **橙色预警（Ⅱ级应急响应）**，生效时间 2026-12-25 12:00。当前市区 AQI **87（良）**，PM2.5 65 μg/m³，风速 11.9 m/s，扩散条件**好**（风速 >4m/s，扩散条件转好，应急响应可能提前解除）。\n区域联动（11 城）：中位 AQI 65，0 城达中度污染以上，北京 76（良），未来 24h 转差，区域分化。\n北京官方：橙色预警 2026-11-09 启动、2026-11-15 解除（持续 6 天）；两地均已解除；按历史 3 次可比过程（德州通常在北京解除后 2 天解除）推算 2026-11-17（已到期）。\n### 对供应商的影响\n本次预警级别未触发在监控供应商的强制减排措施，生产不受影响。\n\n以上工序与减产比例全部取自《固定源应急减排措施清单》，不是按经验估算；红色预警升级时同一份清单里对应的是全工序停产。\n### 历史规律\n栏目共识别出 27 次「启动→终止」完整的同类响应，中位持续 **5 天**（均值 5.5 天，P75 8 天，范围 2–12 天）。本次响应已终止，不再适用时长推算。",
+    "summary_md": "### 今日态势\n德州市于 **2026-12-25** 发布公告《关于终止重污染天气应急响应的通知》，预警级别为 **橙色预警（Ⅱ级应急响应）**，生效时间 2026-12-25 12:00。当前市区 AQI **107（轻度污染）**，PM2.5 81 μg/m³，风速 7.8 m/s，扩散条件**好**（风速 >4m/s，扩散条件转好，应急响应可能提前解除）。\n区域联动（11 城）：中位 AQI 76，0 城达中度污染以上，北京 53（良），未来 24h 转差，区域分化。\n北京官方：橙色预警 2026-11-09 启动、2026-11-15 解除（持续 6 天）；两地均已解除；按历史 3 次可比过程（德州通常在北京解除后 2 天解除）推算 2026-11-17（已到期）。\n### 对供应商的影响\n本次预警级别未触发在监控供应商的强制减排措施，生产不受影响。\n\n以上工序与减产比例全部取自《固定源应急减排措施清单》，不是按经验估算；红色预警升级时同一份清单里对应的是全工序停产。\n### 历史规律\n栏目共识别出 27 次「启动→终止」完整的同类响应，中位持续 **5 天**（均值 5.5 天，P75 8 天，范围 2–12 天）。本次响应已终止，不再适用时长推算。",
     "counter_hoarding": [
       "限产约束解除，通知供应商恢复正常交付，并核对前期欠交与在途数量"
     ],
@@ -2544,7 +2544,7 @@
     "i18n": {
       "en": {
         "headline": "Emergency response terminated — production restrictions lifted",
-        "summary_md": "### Situation today\nDezhou published “关于终止重污染天气应急响应的通知” on **2026-12-25**, alert level **Orange alert (Ⅱ级)**, effective 2026-12-25 12:00. City AQI **87**, PM2.5 65 μg/m³, wind 11.9 m/s, dispersion **good**.\nRegion (11 cities): median AQI 65, 0 at moderate pollution or worse, Beijing 76, worsening over the next 24h — mixed across the region.\nBeijing official: 橙色预警 from 2026-11-09 to 2026-11-15 (6 days) — Both Beijing and Dezhou have lifted their alerts; across 3 comparable episodes Dezhou ended a median of 2 days after Beijing, pointing to 2026-11-17 (already due).\n### Impact on suppliers\nThis alert level does not trigger mandatory measures for any monitored supplier.\n\nAll processes and cut percentages come from the official fixed-source reduction list, not from rules of thumb; a red alert turns the same rows into a full shutdown.\n### Historical pattern\nThe notice column yields 27 complete start→terminate episodes; median **5 days** (mean 5.5, P75 8, range 2–12). The response has already been terminated, so no further duration estimate applies.",
+        "summary_md": "### Situation today\nDezhou published “关于终止重污染天气应急响应的通知” on **2026-12-25**, alert level **Orange alert (Ⅱ级)**, effective 2026-12-25 12:00. City AQI **107**, PM2.5 81 μg/m³, wind 7.8 m/s, dispersion **good**.\nRegion (11 cities): median AQI 76, 0 at moderate pollution or worse, Beijing 53, worsening over the next 24h — mixed across the region.\nBeijing official: 橙色预警 from 2026-11-09 to 2026-11-15 (6 days) — Both Beijing and Dezhou have lifted their alerts; across 3 comparable episodes Dezhou ended a median of 2 days after Beijing, pointing to 2026-11-17 (already due).\n### Impact on suppliers\nThis alert level does not trigger mandatory measures for any monitored supplier.\n\nAll processes and cut percentages come from the official fixed-source reduction list, not from rules of thumb; a red alert turns the same rows into a full shutdown.\n### Historical pattern\nThe notice column yields 27 complete start→terminate episodes; median **5 days** (mean 5.5, P75 8, range 2–12). The response has already been terminated, so no further duration estimate applies.",
         "counter_hoarding": [
           "Restrictions are lifted — ask suppliers to resume normal delivery and reconcile outstanding orders"
         ],
@@ -2554,14 +2554,14 @@
         "outlook": "The response has been terminated — restrictions are lifted; watch the column for the next start notice and keep the weekly check."
       }
     },
-    "refreshed_at": "2026-12-27T19:56:36+08:00"
+    "refreshed_at": "2026-12-28T01:27:43+08:00"
   },
   "prediction": {
     "available": true,
     "predicted_days": 4,
     "predicted_end": null,
     "elapsed_days": 2,
-    "as_of": "2026-12-27T19:56+08:00",
+    "as_of": "2026-12-28T01:27+08:00",
     "conditional": false,
     "conditional_samples": 0,
     "remaining_days": null,
@@ -2725,30 +2725,30 @@
     },
     "current": {
       "hot_count": 0,
-      "city_aqi_3d": 131.1,
-      "forecast_peak": 164.0,
+      "city_aqi_3d": 110.7,
+      "forecast_peak": 184.0,
       "status": "watch",
       "city_status": "watch"
     },
     "stations": {
       "total": 74,
-      "exceed_hot": 2,
-      "exceed_100": 18,
-      "share": 2.7
+      "exceed_hot": 4,
+      "exceed_100": 39,
+      "share": 5.4
     },
     "samples": {
       "positive_days": 56,
       "history_days": 1606
     },
-    "generated_at": "2026-12-27T19:56:36+08:00"
+    "generated_at": "2026-12-28T01:27:43+08:00"
   },
   "re_alert": {
     "available": true,
-    "probability": 53,
+    "probability": 75,
     "level": "elevated",
     "horizon_hours": 72,
-    "peak_aqi": 164,
-    "hot_hours": 12,
+    "peak_aqi": 184,
+    "hot_hours": 31,
     "calm_hours": 0,
     "calm_share": 0,
     "rain_mm": 0,
@@ -2756,14 +2756,14 @@
     "drivers": [
       {
         "key": "peak",
-        "value": 164,
-        "ratio": 1.13,
-        "points": 25.4
+        "value": 184,
+        "ratio": 1.27,
+        "points": 34.6
       },
       {
         "key": "persist",
-        "value": 12,
-        "points": 12.5
+        "value": 31,
+        "points": 25.0
       },
       {
         "key": "calm",
@@ -2776,7 +2776,7 @@
         "points": 15.0
       }
     ],
-    "generated_at": "2026-12-27T19:56:36+08:00"
+    "generated_at": "2026-12-28T01:27:43+08:00"
   },
   "sources": {
     "notice": {
